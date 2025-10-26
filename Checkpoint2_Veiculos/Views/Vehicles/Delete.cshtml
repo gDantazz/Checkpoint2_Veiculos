@@ -1,0 +1,16 @@
+@model Checkpoint2.Veiculos.Models.Vehicle
+@{
+    ViewData["Title"] = "Confirmar Remoção";
+}
+<h2>Confirmar Remoção</h2>
+
+<div class="alert alert-danger">
+    <h5>Você tem certeza que deseja remover o veículo abaixo?</h5>
+    <p><strong>@Model.Make - @Model.Model (@Model.Year)</strong></p>
+</div>
+
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit" class="btn btn-danger">Sim, remover</button>
+    <a class="btn btn-secondary" href="/Vehicles">Cancelar</a>
+</form>

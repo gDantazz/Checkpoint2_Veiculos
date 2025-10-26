@@ -1,0 +1,22 @@
+@model Checkpoint2.Veiculos.Models.Vehicle
+@{
+    ViewData["Title"] = "Detalhes do Veículo";
+}
+<h2>Detalhes</h2>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Make - @Model.Model (@Model.Year)</h5>
+        <p class="card-text">@Model.Description</p>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">Tipo: @Model.Type</li>
+            <li class="list-group-item">Data da Aquisição: @Model.PurchaseDate.ToString("dd/MM/yyyy")</li>
+            <li class="list-group-item">Preço: @string.Format(System.Globalization.CultureInfo.GetCultureInfo("pt-BR"), "{0:C}", Model.Price)</li>
+            <li class="list-group-item">À Venda: @(Model.IsForSale ? "Sim" : "Não")</li>
+        </ul>
+        <div class="mt-3">
+            <a class="btn btn-warning" href="/Vehicles/Edit/@Model.Id">Editar</a>
+            <a class="btn btn-secondary" href="/Vehicles">Voltar</a>
+        </div>
+    </div>
+</div>
