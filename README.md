@@ -128,7 +128,7 @@ Pacotes principais:
 
 ## Repositório GitHub
   
-`https://github.com/usuario/Checkpoint2_Veiculos`  
+`https://github.com/gDantazz/Checkpoint2_Veiculos?tab=readme-ov-file`  
 
 ---
 
@@ -136,4 +136,4 @@ Pacotes principais:
 
 ![Principal](image.png)
 ![Cadastro de veículo](image-1.png)
-![Exlusão de veículo](image-2.png)
+![Exclusão de veículo](image-2.png)
