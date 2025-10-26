@@ -128,7 +128,7 @@ Pacotes principais:
 
 ## Repositório GitHub
   
-`https://github.com/gDantazz/Checkpoint2_Veiculos?tab=readme-ov-file`  
+`https://github.com/gDantazz/Checkpoint2_Veiculos`  
 
 ---
 
